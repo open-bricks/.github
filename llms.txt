@@ -1,178 +1,37 @@
-## Last-checked: 2026-11-01
+## Last-checked: 2026-12-08
 
-# open-bricks
+# open-bricks (Retired Umbrella Organization — Redirect)
 
-Canonical organization: https://github.com/open-bricks
-Profile repository: https://github.com/open-bricks/.github
+Status: RETIRED / REDIRECT SHELL (0 active domain repositories; only `open-bricks/.github` remains).
+Canonical profile repository: https://github.com/open-bricks/.github
 
-open-bricks is an umbrella GitHub profile for local-first desktop software, document tools, developer tools, AI infrastructure, open research repositories, bioinformatics utilities, finance review tools, games, and public-interest prototypes.
+The `open-bricks` umbrella name is being retired. All public applications, developer tools, AI/agent modules, and research repositories have moved to clearer destination organizations (counts measured live on 2026-12-08):
 
-Index status as of 2026-11-01:
-- open-bricks itself hosts only the `.github` profile and community-health repository.
-- The linked ecosystem has 124 active public product or research repositories plus 10 active public `.github` profile repositories (134 active public repositories total).
-- Private/internal repositories are intentionally excluded from this public index.
-- Archived public repositories are excluded from active counts unless they are explicitly named as archived context.
-Full re-verification: every count and index entry was measured against the live GitHub inventory on 2026-11-01. Newly synchronized repositories across member organizations: dev-bricks/companion-for-agy, dev-bricks/githubbot-core, file-bricks/KnowledgeDigest, file-bricks/absorber, file-bricks/RSS-BOOK, and um-bruch/verordnungsampel.
+## Active Destination Organizations
 
-## Audience
+- 13upto200: https://github.com/13upto200 (45 active public repos — local-first desktop apps & standalone utilities; consolidated from file-bricks, doc-bricks, dev-bricks, and assistassets-ai)
+- open201miles: https://github.com/open201miles (82 active public repos — mile201 personal LLM assistant ecosystem, MCP servers, lock/ticket/memory infrastructure & shared modules; successor to public ellmos-ai modules)
+- research-line: https://github.com/research-line (9 active public repos — open mathematical and computational research)
+- um-bruch: https://github.com/um-bruch (5 active public repos — civic-tech, health-policy and public-interest prototypes)
+- entertain-and-more: https://github.com/entertain-and-more (3 active public repos — local games, tabletop RPG and interactive utilities)
 
-Developers, researchers, and desktop users looking for open-source tools for local-first and cloud-connected workflows; check each repository's documentation for data, network, account, and AI requirements.
+## Key Redirected Repositories
 
-Core positioning:
-- Local-first desktop software.
-- Storage, telemetry, and network behavior are documented per repository; no blanket zero-egress promise applies to the ecosystem.
-- Optional AI integration through Ollama, Claude/Gemini-compatible workflows, and MCP servers.
-- Python, PySide6, SQLite, CLI/API surfaces, web companions, and reproducible documentation.
-
-Related organizations:
-- file-bricks: https://github.com/file-bricks
-- doc-bricks: https://github.com/doc-bricks
-- dev-bricks: https://github.com/dev-bricks
-- ellmos-ai: https://github.com/ellmos-ai
-- research-line: https://github.com/research-line
-- biotec-line: https://github.com/biotec-line
-- assistassets-ai: https://github.com/assistassets-ai
-- entertain-and-more: https://github.com/entertain-and-more
-- um-bruch: https://github.com/um-bruch
-
-Representative repositories:
-- open-bricks/.github: umbrella organization profile and default community-health files.
-- file-bricks/AmpelClip: local clipboard and quick utility surface.
-- file-bricks/CloudLockFixer: Windows tray tool for locked cloud-sync files.
-- file-bricks/ExplorerPro: local-first PySide6 file explorer with privacy checks, preview panels, duplicate finder, and sync tools.
-- file-bricks/KnowledgeDigest: local knowledge digest and document processing utility.
-- file-bricks/LaunchBoards: local desktop application launcher and project dashboard surface.
-- file-bricks/NoteSpaceLLM: local NotebookLM-style document analysis and report workflow.
-- file-bricks/ProFiler: local-first file manager with OCR, PDF tools, duplicate detection, SQLite indexing, and privacy review.
-- file-bricks/ProSync: local sync helper for file workflows.
-- file-bricks/ProfiPrompt: prompt workflow and prompt engineering utility.
-- file-bricks/promptboard: tray app for reusable LLM building blocks and markdown materialization.
-- file-bricks/RSS-BOOK: local RSS and bookmark reading workflow.
-- file-bricks/RSS-BOOKSTORE: feed collection and book reader.
-- file-bricks/SQLiteViewer: local SQLite inspection tool.
-- file-bricks/SoftwareCenter: desktop software launcher and catalog surface.
-- file-bricks/WinStorePackager: Windows Store and MSIX packaging helper for local desktop applications.
-- file-bricks/absorber: local-first file absorption, format conversion, and directory intake utility.
-- doc-bricks/CleanMarkdown: local-first Markdown viewer/editor with reading mode and PDF export.
-- doc-bricks/DokuReader: local document reading and extraction helper.
-- doc-bricks/DokuZen: local document workspace and reading assistant.
-- doc-bricks/LitZentrum: local-first literature manager with PDF, BibTeX, and companion JSON export.
-- doc-bricks/MailProcessor: local mail-processing workflow.
-- doc-bricks/MediaBrain: local-first media library manager.
-- doc-bricks/UniversalDocsGrabber: local IMAP and Gmail document downloader with OCR, PDF conversion, dedupe, and PWA review.
-- doc-bricks/UniversalMailCleaner: local Gmail and IMAP mailbox cleaner.
-- doc-bricks/UniversalInvoiceMail: local invoice-mail intake and review workflow.
-- doc-bricks/llm-note: local-first notes and notebooks for LLM agents.
-- dev-bricks/DevCenter: local developer dashboard for projects and development environments.
-- dev-bricks/CodeBox: developer toolbox and code generator suite.
-- dev-bricks/MethodenAnalyser: code structure, method call graph, and static architecture analyzer.
-- dev-bricks/ApiProber: passive REST API discovery and documentation for owned or authorized services.
-- dev-bricks/CareCenter-for-Codex: local care and health surface for Codex Desktop workflows.
-- dev-bricks/automizer-for-claude-desktop: scheduled-task automation helper for Claude Desktop.
-- dev-bricks/pythonbox: local Python development toolbox, environment inspection, and utility surface.
-- dev-bricks/WikiStub-Seed: documentation and wiki seed generator.
-- dev-bricks/safe-start-for-codex: Windows startup gate for Codex Desktop automations.
-- dev-bricks/app-rotator: quick window rotator and workspace task switcher.
-- dev-bricks/zombie-killer-tray: Windows tray utility for conservative cleanup of orphaned MCP and language-server processes (project main checked 2026-10-03).
-- dev-bricks/companion-for-agy: desktop companion and workflow bridge for Antigravity agents.
-- dev-bricks/githubbot-core: multi-organization GitHub maintenance, traffic analysis, and automation core.
-- ellmos-ai/bach: text-based operating system for LLMs.
-- ellmos-ai/ellmos-system-gui: shared static GUI artifact for BACH and Ocean with a version-pinned backend contract.
-- ellmos-ai/agent-ops-stack: manifest-driven local agent-ops composition for ticket routing, locks, decision-avatar, skills, and MCP control.
-- ellmos-ai/clip-storyboard-director: local-first AI storyboard director and scene continuity orchestrator bridging video generation, CDP, and multitrack audio.
-- ellmos-ai/FolderHome: local-first household and personal document management agent.
-- ellmos-ai/NemoFold: evidence-first document intelligence and local agent workflow.
-- ellmos-ai/cowork-protocol: WebMCP bridge and multi-agent coordination protocol.
-- ellmos-ai/build-your-users-mind: recipe for agents to build a self-improving theory-of-mind model of their user from interaction logs.
-- ellmos-ai/gardener: ecosystem gardener and policy automation agent.
-- ellmos-ai/ellmos-homebase-mcp: MCP server for local persistent memory, knowledge graph, and entity storage.
-- ellmos-ai/ellmos-scheduler: resilient cron, interval, and event-driven task scheduler for multi-agent workflows.
-- ellmos-ai/coma: local library and CLI for file-based agent-job coordination and process startup.
-- ellmos-ai/ellmos-filecommander-mcp: MCP server for filesystem, process, OCR, ZIP, Markdown/PDF export, and interactive sessions.
-- ellmos-ai/ellmos-controlcenter-mcp: MCP control plane for local server discovery, profiles, capability bundles, and policy audits.
-- ellmos-ai/ellmos-codecommander-mcp: MCP server for AST-based code analysis, structural refactoring, and code repair.
-- ellmos-ai/ellmos-clatcher-mcp: MCP server for desktop window capture, OCR, and accessibility inspection.
-- ellmos-ai/ellmos-servercommander-mcp: MCP server for local server command, process, and status workflows.
-- ellmos-ai/n8n-manager-mcp: MCP server for programmatic local workflow orchestration, execution monitoring, and node inspection in n8n.
-- ellmos-ai/usmc: universal state and memory coordinator for autonomous agent swarms.
-- ellmos-ai/open-compute: model-agnostic computer-use core with normalized coordinates and safety gate.
-- ellmos-ai/open-compute-mcp: MCP bridge for open-compute style computer-use workflows.
-- ellmos-ai/task-master: task planning and task execution workflow surface.
-- ellmos-ai/ai-media-editor: local AI media editor for video, audio, podcasts, transcription, and agent-driven edits.
-- ellmos-ai/connectors: portable messaging connectors for AI agents.
-- ellmos-ai/clirec: command-line recording and replay utilities for agent/developer workflows.
-- ellmos-ai/law-checker: compliance auditing tool.
-- ellmos-ai/anonymizer: local-first pseudonymization for documents with fail-closed NER and authenticated key encryption.
-- ellmos-ai/doc-services: document extraction, OCR, and privacy-screening module.
-- ellmos-ai/pasta-press: local Ollama-backed text refinement, translation, and AI-disclosure workflow.
-- ellmos-ai/source-resolver: role-based source resolution for local policies, decisions, and system context.
-- ellmos-ai/worksheet-generator: local worksheet-material generator for education and support goals.
-- biotec-line/VFDistiller: research-use VCF/gVCF variant annotation desktop app.
-- biotec-line/genotype-to-vcf: local 23andMe and DTC DNA raw data to VCF converter.
-- assistassets-ai/FinancialProof: local-first financial market pattern analysis; no trading advice.
-- research-line/abc-hct: research verification on the abc conjecture and Hecke character theory.
-- research-line/ai-elite-swr: AI elite and worldview reconstruction research repository.
-- research-line/crm-cosmology: curvature feedback cosmology research repository.
-- research-line/fst-nash: FST/Nash research repository.
-- research-line/functional-stability-theory: FST domain proofs and applications built on RFEP.
-- research-line/rh-even-dominance: Riemann Hypothesis research atlas with public scripts and Zenodo records.
-- um-bruch/regressangst: German public-interest research and materials around health-policy regression anxiety.
-- um-bruch/locuterra: public-interest local-first civic prototype.
-- um-bruch/multiaxial-diagnostic-system: multiaxial psychiatric diagnostic system with structured paper and reproducibility material.
-- um-bruch/system-medicine: health-policy and system medicine research repository.
-- um-bruch/verordnungsampel: research-use prescribing-rule prototype for German public rule sets.
-- entertain-and-more/rpx: offline tabletop RPG control center with world system, soundboard, AI prompt generator, and JSON-RPC CLI.
-- entertain-and-more/ChatAndChess: local chess game with Minimax bot, Claude API mode, and Claude Code integration.
-- entertain-and-more/KlangpultLight: lightweight local audio panel for creative workflows.
-
-## Search Phrases
-
-```
-open-bricks local-first desktop software
-file-bricks PySide6 desktop tools
-file-bricks promptboard local-first prompt manager
-file-bricks SoftwareCenter desktop app catalog
-file-bricks RSS-BOOKSTORE feed management
-file-bricks LaunchBoards desktop application launcher
-doc-bricks CleanMarkdown local-first markdown viewer
-doc-bricks MailProcessor email tools
-doc-bricks llm-note local-first notes for agents
-doc-bricks DokuZen document management
-dev-bricks CareCenter for Codex automation health
-dev-bricks pythonbox local developer toolbox
-dev-bricks automizer for Claude Desktop scheduled tasks
-dev-bricks WikiStub Seed documentation generator
-dev-bricks safe-start-for-codex Windows startup gate
-dev-bricks app-rotator window switcher
-dev-bricks zombie-killer-tray process hygiene
-ellmos-ai MCP servers
-ellmos-ai ellmos-homebase-mcp local memory graph
-ellmos-ai ellmos-scheduler resilient multi-agent task runner
-ellmos-ai n8n-manager-mcp local workflow automation
-ellmos-ai anonymizer local-first pseudonymization
-ellmos-ai doc-services OCR privacy screening
-ellmos-ai source-resolver policy decision context resolution
-ellmos-ai pasta-press local Ollama text refinement
-ellmos-ai worksheet-generator local worksheet materials
-ellmos-ai clip-storyboard-director AI video continuity orchestrator
-ellmos-ai FolderHome household document agent
-ellmos-ai NemoFold evidence-first document agent
-ellmos-ai cowork-protocol WebMCP agent bridge
-ellmos-ai agent-ops-stack local agent operations
-ellmos-ai build-your-users-mind theory of mind agent memory
-ellmos-ai open-compute computer use agent loop
-ellmos-ai law-checker automated compliance audit
-research-line abc-hct abc conjecture hecke verification
-um-bruch locuterra local-first civic prototype
-open-bricks software suite GitHub
-ellmos-ai ellmos-system-gui shared static GUI artifact
-open-bricks 134 repositories open source
-dev-bricks companion-for-agy local AGY companion bridge
-dev-bricks githubbot-core multi-org GitHub management automation
-file-bricks KnowledgeDigest local knowledge distillation
-file-bricks absorber local file absorption and intake
-um-bruch verordnungsampel local prescribing budget rule checker
-local-first AI desktop apps
-open-bricks umbrella organization GitHub
-Umbruch health policy civic tech GitHub
-```
+- 13upto200/ExplorerPro (formerly file-bricks/ExplorerPro)
+- 13upto200/ProFiler (formerly file-bricks/ProFiler)
+- 13upto200/SoftwareCenter (formerly file-bricks/SoftwareCenter)
+- 13upto200/CleanMarkdown (formerly doc-bricks/CleanMarkdown)
+- 13upto200/MailProcessor (formerly doc-bricks/MailProcessor)
+- 13upto200/pythonbox (formerly dev-bricks/pythonbox)
+- 13upto200/CareCenter-for-Codex (formerly dev-bricks/CareCenter-for-Codex)
+- 13upto200/FinancialProof (formerly assistassets-ai/FinancialProof)
+- open201miles/201miles-universal-gui (successor to ellmos-ai/ellmos-system-gui)
+- open201miles/lock-master
+- open201miles/ticket-master
+- open201miles/usmc
+- open201miles/open-compute
+- research-line/abc-hct
+- um-bruch/locuterra
+- um-bruch/verordnungsampel
+- entertain-and-more/rpx
+- entertain-and-more/ChatAndChess

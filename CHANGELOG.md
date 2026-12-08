@@ -2,6 +2,12 @@
 
 All notable changes to the `open-bricks` organization profile and shared community files will be documented in this file.
 
+## [2.0.0] - 2026-12-08
+
+### Retired Umbrella & Redirect Profile
+- Retired the `open-bricks` umbrella organization name (`0` active domain repositories; only `.github` remains as a redirect shell).
+- Updated `profile/README.md`, `profile/README_de.md`, `README.md`, `llms.txt`, and `tests/test_profile_parity.py` to direct visitors and crawlers to the active public destination organizations: `13upto200` (45 active public desktop/utility repos), `open201miles` (82 active public `mile201` ecosystem repos), `research-line` (9), `um-bruch` (5), and `entertain-and-more` (3), all live-verified on `2026-12-08`.
+
 ## [Unreleased] - 2026-11-01
 
 ### Maintenance, Ecosystem Index & Discoverability
