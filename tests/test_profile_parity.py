@@ -83,7 +83,7 @@ def test_security_policy_text_and_link_parity():
     assert sec_path.is_file(), "SECURITY.md does not exist"
     sec_content = sec_path.read_text(encoding="utf-8")
     assert "48 hours" in sec_content, "Missing organization response commitment in SECURITY.md"
-    assert "security@open-bricks.org" in sec_content, "Missing primary security contact"
+    assert "kontakt@lukas-geiger-ai.de" in sec_content, "Missing primary security contact"
 
     profile_content = PROFILE_EN.read_text(encoding="utf-8")
     policy_href = "https://github.com/open-bricks/.github/blob/main/SECURITY.md"
